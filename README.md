@@ -2,7 +2,7 @@
 
 一套可复用的 agent 循环技能：把「让 agent 每天自己干活」从一堆提示词，变成有排程、有台账、有验收、有止损的工程。
 
-> English summary: A reusable skill pack for running autonomous agent loops — scheduling, ledgers, adopt-scoring, external-skill vetting, stop-loss ladders, adversarial acceptance, scheduled-write failure diagnosis, content experiment logs, and reporting discipline. Each skill is a self-contained `SKILL.md` with triggers, steps, hard rules, output formats, and stop conditions. Copy `skills/` into your agent's skill directory to use.
+> English summary: A reusable skill pack for running autonomous agent loops — domestic-email bridging (QQ/163 mail into an agent-readable inbox), scheduling, ledgers, adopt-scoring, external-skill vetting, stop-loss ladders, adversarial acceptance, scheduled-write failure diagnosis, content experiment logs, and reporting discipline. Each skill is a self-contained `SKILL.md` with triggers, steps, hard rules, output formats, and stop conditions. Copy `skills/` into your agent's skill directory to use.
 
 ## 为什么是循环，不是提示词
 
@@ -14,6 +14,7 @@
 
 | 技能 | 一句话 | 触发场景 |
 |---|---|---|
+| [domestic-email-bridge](skills/domestic-email-bridge/SKILL.md) | 让 agent 管国内邮件：QQ/163 等无连接器邮箱用收信规则自动转发到已连接邮箱，验证码通知信全自动读 | 重要邮件在国内邮箱、agent 读不到只能靠截图喂 |
 | [loop-design](skills/loop-design/SKILL.md) | 设计一个新循环：分类、阶段、出口、预算一次定义全 | 新建/改造定时任务、自动化流程 |
 | [loop-scheduling](skills/loop-scheduling/SKILL.md) | 多循环串行链排程：锚点不动、错峰启动、额度预算 | 循环数量变多、互相撞车抢资源 |
 | [loop-ledger](skills/loop-ledger/SKILL.md) | 台账与调查水位线：成功才推进、失败补查、去重、7/14 天复查 | 每日调查/学习/巡检类循环 |
